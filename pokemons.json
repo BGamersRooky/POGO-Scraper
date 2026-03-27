@@ -22,14 +22,14 @@
     "mega": true
   },
   {
-    "name": "Mewtwo",
-    "dex_number": 150,
+    "name": "Kyogre",
+    "dex_number": 382,
     "types": [
-      "Psychic"
+      "Water"
     ],
     "tier": "S",
     "rank": 3,
-    "shadow": true
+    "primal": true
   },
   {
     "name": "Eternatus",
@@ -42,45 +42,14 @@
     "rank": 4
   },
   {
-    "name": "Black Kyurem",
-    "dex_number": 646,
+    "name": "Mewtwo",
+    "dex_number": 150,
     "types": [
-      "Dragon",
-      "Ice"
+      "Psychic"
     ],
     "tier": "S",
-    "rank": 5
-  },
-  {
-    "name": "Kyogre",
-    "dex_number": 382,
-    "types": [
-      "Water"
-    ],
-    "tier": "S",
-    "rank": 6,
-    "primal": true
-  },
-  {
-    "name": "Salamence",
-    "dex_number": 373,
-    "types": [
-      "Dragon",
-      "Flying"
-    ],
-    "tier": "S",
-    "rank": 7,
+    "rank": 5,
     "shadow": true
-  },
-  {
-    "name": "Dawn Wings Necrozma",
-    "dex_number": 800,
-    "types": [
-      "Psychic",
-      "Ghost"
-    ],
-    "tier": "S",
-    "rank": 8
   },
   {
     "name": "Blaziken",
@@ -90,28 +59,29 @@
       "Fighting"
     ],
     "tier": "S",
-    "rank": 9,
+    "rank": 6,
     "mega": true
   },
   {
-    "name": "Crowned Sword Zacian",
-    "dex_number": 888,
-    "types": [
-      "Fairy",
-      "Steel"
-    ],
-    "tier": "S",
-    "rank": 10
-  },
-  {
-    "name": "White Kyurem",
+    "name": "Black Kyurem",
     "dex_number": 646,
     "types": [
       "Dragon",
       "Ice"
     ],
     "tier": "S",
-    "rank": 11
+    "rank": 7
+  },
+  {
+    "name": "Salamence",
+    "dex_number": 373,
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "tier": "S",
+    "rank": 8,
+    "shadow": true
   },
   {
     "name": "Lucario",
@@ -121,8 +91,38 @@
       "Steel"
     ],
     "tier": "S",
-    "rank": 12,
+    "rank": 9,
     "mega": true
+  },
+  {
+    "name": "White Kyurem",
+    "dex_number": 646,
+    "types": [
+      "Dragon",
+      "Ice"
+    ],
+    "tier": "S",
+    "rank": 10
+  },
+  {
+    "name": "Dawn Wings Necrozma",
+    "dex_number": 800,
+    "types": [
+      "Psychic",
+      "Ghost"
+    ],
+    "tier": "S",
+    "rank": 11
+  },
+  {
+    "name": "Crowned Sword Zacian",
+    "dex_number": 888,
+    "types": [
+      "Fairy",
+      "Steel"
+    ],
+    "tier": "S",
+    "rank": 12
   },
   {
     "name": "Rhyperior",
@@ -147,43 +147,43 @@
     "mega": true
   },
   {
+    "name": "Blaziken",
+    "dex_number": 257,
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "tier": "S",
+    "rank": 15,
+    "shadow": true
+  },
+  {
+    "name": "Heracross",
+    "dex_number": 214,
+    "types": [
+      "Bug",
+      "Fighting"
+    ],
+    "tier": "S",
+    "rank": 16,
+    "mega": true
+  },
+  {
+    "name": "Blacephalon",
+    "dex_number": 806,
+    "types": [
+      "Fire",
+      "Ghost"
+    ],
+    "tier": "S",
+    "rank": 17
+  },
+  {
     "name": "Salamence",
     "dex_number": 373,
     "types": [
       "Dragon",
       "Flying"
-    ],
-    "tier": "S",
-    "rank": 15,
-    "mega": true
-  },
-  {
-    "name": "Chandelure",
-    "dex_number": 609,
-    "types": [
-      "Ghost",
-      "Fire"
-    ],
-    "tier": "S",
-    "rank": 16,
-    "shadow": true
-  },
-  {
-    "name": "Regigigas",
-    "dex_number": 486,
-    "types": [
-      "Normal"
-    ],
-    "tier": "S",
-    "rank": 17,
-    "shadow": true
-  },
-  {
-    "name": "Latios",
-    "dex_number": 381,
-    "types": [
-      "Dragon",
-      "Psychic"
     ],
     "tier": "S",
     "rank": 18,
@@ -212,35 +212,36 @@
     "mega": true
   },
   {
-    "name": "Raikou",
-    "dex_number": 243,
+    "name": "Chandelure",
+    "dex_number": 609,
     "types": [
-      "Electric"
+      "Ghost",
+      "Fire"
     ],
     "tier": "A+",
     "rank": 21,
     "shadow": true
   },
   {
-    "name": "Dusk Mane Necrozma",
-    "dex_number": 800,
+    "name": "Latios",
+    "dex_number": 381,
     "types": [
-      "Psychic",
-      "Steel"
+      "Dragon",
+      "Psychic"
     ],
     "tier": "A+",
-    "rank": 22
+    "rank": 22,
+    "mega": true
   },
   {
-    "name": "Gengar",
-    "dex_number": 94,
+    "name": "Regigigas",
+    "dex_number": 486,
     "types": [
-      "Ghost",
-      "Poison"
+      "Normal"
     ],
     "tier": "A+",
     "rank": 23,
-    "mega": true
+    "shadow": true
   },
   {
     "name": "Garchomp",
@@ -254,99 +255,34 @@
     "shadow": true
   },
   {
-    "name": "Crowned Shield Zamazenta",
-    "dex_number": 889,
+    "name": "Dusk Mane Necrozma",
+    "dex_number": 800,
     "types": [
-      "Fighting",
+      "Psychic",
       "Steel"
     ],
     "tier": "A+",
     "rank": 25
   },
   {
-    "name": "Mamoswine",
-    "dex_number": 473,
+    "name": "Raikou",
+    "dex_number": 243,
     "types": [
-      "Ice",
-      "Ground"
+      "Electric"
     ],
     "tier": "A+",
     "rank": 26,
     "shadow": true
   },
   {
-    "name": "Tyranitar",
-    "dex_number": 248,
+    "name": "Gengar",
+    "dex_number": 94,
     "types": [
-      "Rock",
-      "Dark"
+      "Ghost",
+      "Poison"
     ],
     "tier": "A+",
     "rank": 27,
-    "shadow": true
-  },
-  {
-    "name": "Heracross",
-    "dex_number": 214,
-    "types": [
-      "Bug",
-      "Fighting"
-    ],
-    "tier": "A+",
-    "rank": 28,
-    "mega": true
-  },
-  {
-    "name": "Rayquaza",
-    "dex_number": 384,
-    "types": [
-      "Dragon",
-      "Flying"
-    ],
-    "tier": "A+",
-    "rank": 29
-  },
-  {
-    "name": "Groudon",
-    "dex_number": 383,
-    "types": [
-      "Ground"
-    ],
-    "tier": "A+",
-    "rank": 30,
-    "shadow": true
-  },
-  {
-    "name": "Gallade",
-    "dex_number": 475,
-    "types": [
-      "Psychic",
-      "Fighting"
-    ],
-    "tier": "A+",
-    "rank": 31,
-    "mega": true
-  },
-  {
-    "name": "Blaziken",
-    "dex_number": 257,
-    "types": [
-      "Fire",
-      "Fighting"
-    ],
-    "tier": "A+",
-    "rank": 32,
-    "shadow": true
-  },
-  {
-    "name": "Charizard Y",
-    "dex_number": 6,
-    "types": [
-      "Fire",
-      "Flying"
-    ],
-    "tier": "A+",
-    "rank": 33,
     "mega": true
   },
   {
@@ -357,19 +293,113 @@
       "Flying"
     ],
     "tier": "A+",
-    "rank": 34,
+    "rank": 28,
     "shadow": true
   },
   {
-    "name": "Excadrill",
-    "dex_number": 530,
+    "name": "Mamoswine",
+    "dex_number": 473,
     "types": [
-      "Ground",
+      "Ice",
+      "Ground"
+    ],
+    "tier": "A+",
+    "rank": 29,
+    "shadow": true
+  },
+  {
+    "name": "Crowned Shield Zamazenta",
+    "dex_number": 889,
+    "types": [
+      "Fighting",
       "Steel"
+    ],
+    "tier": "A+",
+    "rank": 30
+  },
+  {
+    "name": "Tyranitar",
+    "dex_number": 248,
+    "types": [
+      "Rock",
+      "Dark"
+    ],
+    "tier": "A+",
+    "rank": 31,
+    "shadow": true
+  },
+  {
+    "name": "Groudon",
+    "dex_number": 383,
+    "types": [
+      "Ground"
+    ],
+    "tier": "A+",
+    "rank": 32,
+    "shadow": true
+  },
+  {
+    "name": "Kartana",
+    "dex_number": 798,
+    "types": [
+      "Grass",
+      "Steel"
+    ],
+    "tier": "A+",
+    "rank": 33
+  },
+  {
+    "name": "Rayquaza",
+    "dex_number": 384,
+    "types": [
+      "Dragon",
+      "Flying"
+    ],
+    "tier": "A+",
+    "rank": 34
+  },
+  {
+    "name": "Thundurus (Therian Forme)",
+    "dex_number": 642,
+    "types": [
+      "Electric",
+      "Flying"
     ],
     "tier": "A+",
     "rank": 35,
     "shadow": true
+  },
+  {
+    "name": "Gallade",
+    "dex_number": 475,
+    "types": [
+      "Psychic",
+      "Fighting"
+    ],
+    "tier": "A+",
+    "rank": 36,
+    "mega": true
+  },
+  {
+    "name": "Charizard Y",
+    "dex_number": 6,
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "tier": "A+",
+    "rank": 37,
+    "mega": true
+  },
+  {
+    "name": "Keldeo (Resolute Forme)",
+    "dex_number": 647,
+    "types": [
+      "Water",
+      "Fighting"
+    ],
+    "tier": "A+",
+    "rank": 38
   },
   {
     "name": "Diancie",
@@ -379,8 +409,19 @@
       "Fairy"
     ],
     "tier": "A+",
-    "rank": 36,
+    "rank": 39,
     "mega": true
+  },
+  {
+    "name": "Excadrill",
+    "dex_number": 530,
+    "types": [
+      "Ground",
+      "Steel"
+    ],
+    "tier": "A+",
+    "rank": 40,
+    "shadow": true
   },
   {
     "name": "Metagross",
@@ -390,38 +431,7 @@
       "Psychic"
     ],
     "tier": "A+",
-    "rank": 37,
-    "shadow": true
-  },
-  {
-    "name": "Terrakion",
-    "dex_number": 639,
-    "types": [
-      "Rock",
-      "Fighting"
-    ],
-    "tier": "A+",
-    "rank": 38
-  },
-  {
-    "name": "Alakazam",
-    "dex_number": 65,
-    "types": [
-      "Psychic"
-    ],
-    "tier": "A+",
-    "rank": 39,
-    "mega": true
-  },
-  {
-    "name": "Heatran",
-    "dex_number": 485,
-    "types": [
-      "Fire",
-      "Steel"
-    ],
-    "tier": "A+",
-    "rank": 40,
+    "rank": 41,
     "shadow": true
   },
   {
@@ -431,7 +441,38 @@
       "Rock"
     ],
     "tier": "A+",
-    "rank": 41,
+    "rank": 42,
+    "shadow": true
+  },
+  {
+    "name": "Alakazam",
+    "dex_number": 65,
+    "types": [
+      "Psychic"
+    ],
+    "tier": "A+",
+    "rank": 43,
+    "mega": true
+  },
+  {
+    "name": "Terrakion",
+    "dex_number": 639,
+    "types": [
+      "Rock",
+      "Fighting"
+    ],
+    "tier": "A+",
+    "rank": 44
+  },
+  {
+    "name": "Heatran",
+    "dex_number": 485,
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "tier": "A+",
+    "rank": 45,
     "shadow": true
   },
   {
@@ -442,7 +483,18 @@
       "Dragon"
     ],
     "tier": "A+",
-    "rank": 42,
+    "rank": 46,
+    "mega": true
+  },
+  {
+    "name": "Swampert",
+    "dex_number": 260,
+    "types": [
+      "Water",
+      "Ground"
+    ],
+    "tier": "A+",
+    "rank": 47,
     "mega": true
   },
   {
@@ -452,7 +504,7 @@
       "Dark"
     ],
     "tier": "A+",
-    "rank": 43,
+    "rank": 48,
     "shadow": true
   },
   {
@@ -463,19 +515,8 @@
       "Psychic"
     ],
     "tier": "A+",
-    "rank": 44,
+    "rank": 49,
     "shadow": true
-  },
-  {
-    "name": "Swampert",
-    "dex_number": 260,
-    "types": [
-      "Water",
-      "Ground"
-    ],
-    "tier": "A+",
-    "rank": 45,
-    "mega": true
   },
   {
     "name": "Metagross",
@@ -485,8 +526,28 @@
       "Psychic"
     ],
     "tier": "A+",
-    "rank": 46,
+    "rank": 50,
     "mega": true
+  },
+  {
+    "name": "Landorus (Therian Forme)",
+    "dex_number": 645,
+    "types": [
+      "Ground",
+      "Flying"
+    ],
+    "tier": "A",
+    "rank": 51
+  },
+  {
+    "name": "Lucario",
+    "dex_number": 448,
+    "types": [
+      "Fighting",
+      "Steel"
+    ],
+    "tier": "A",
+    "rank": 52
   },
   {
     "name": "Zapdos",
@@ -495,61 +556,8 @@
       "Electric",
       "Flying"
     ],
-    "tier": "A+",
-    "rank": 47,
-    "shadow": true
-  },
-  {
-    "name": "Therian Forme Landorus",
-    "dex_number": 645,
-    "types": [
-      "Ground",
-      "Flying"
-    ],
-    "tier": "A+",
-    "rank": 48
-  },
-  {
-    "name": "Vikavolt",
-    "dex_number": 738,
-    "types": [
-      "Bug",
-      "Electric"
-    ],
-    "tier": "A+",
-    "rank": 49,
-    "shadow": true
-  },
-  {
-    "name": "Blacephalon",
-    "dex_number": 806,
-    "types": [
-      "Fire",
-      "Ghost"
-    ],
-    "tier": "A+",
-    "rank": 50
-  },
-  {
-    "name": "Weavile",
-    "dex_number": 461,
-    "types": [
-      "Dark",
-      "Ice"
-    ],
     "tier": "A",
-    "rank": 51,
-    "shadow": true
-  },
-  {
-    "name": "Emboar",
-    "dex_number": 500,
-    "types": [
-      "Fire",
-      "Fighting"
-    ],
-    "tier": "A",
-    "rank": 52,
+    "rank": 53,
     "shadow": true
   },
   {
@@ -560,7 +568,29 @@
       "Dragon"
     ],
     "tier": "A",
-    "rank": 53,
+    "rank": 54,
+    "shadow": true
+  },
+  {
+    "name": "Vikavolt",
+    "dex_number": 738,
+    "types": [
+      "Bug",
+      "Electric"
+    ],
+    "tier": "A",
+    "rank": 55,
+    "shadow": true
+  },
+  {
+    "name": "Weavile",
+    "dex_number": 461,
+    "types": [
+      "Dark",
+      "Ice"
+    ],
+    "tier": "A",
+    "rank": 56,
     "shadow": true
   },
   {
@@ -570,77 +600,17 @@
       "Electric"
     ],
     "tier": "A",
-    "rank": 54
+    "rank": 57
   },
   {
-    "name": "Conkeldurr",
-    "dex_number": 534,
+    "name": "Emboar",
+    "dex_number": 500,
     "types": [
+      "Fire",
       "Fighting"
     ],
     "tier": "A",
-    "rank": 55,
-    "shadow": true
-  },
-  {
-    "name": "Regieleki",
-    "dex_number": 894,
-    "types": [
-      "Electric"
-    ],
-    "tier": "A",
-    "rank": 56
-  },
-  {
-    "name": "Standard Mode Darmanitan",
-    "dex_number": 555,
-    "types": [
-      "Fire"
-    ],
-    "tier": "A",
-    "rank": 57,
-    "shadow": true
-  },
-  {
-    "name": "Lucario",
-    "dex_number": 448,
-    "types": [
-      "Fighting",
-      "Steel"
-    ],
-    "tier": "A",
-    "rank": 58
-  },
-  {
-    "name": "Reshiram",
-    "dex_number": 643,
-    "types": [
-      "Dragon",
-      "Fire"
-    ],
-    "tier": "A",
-    "rank": 59
-  },
-  {
-    "name": "Houndoom",
-    "dex_number": 229,
-    "types": [
-      "Dark",
-      "Fire"
-    ],
-    "tier": "A",
-    "rank": 60,
-    "mega": true
-  },
-  {
-    "name": "Apex Ho-Oh",
-    "dex_number": 250,
-    "types": [
-      "Fire",
-      "Flying"
-    ],
-    "tier": "A",
-    "rank": 61,
+    "rank": 58,
     "shadow": true
   },
   {
@@ -651,7 +621,100 @@
       "Dragon"
     ],
     "tier": "A",
+    "rank": 59,
+    "shadow": true
+  },
+  {
+    "name": "Regieleki",
+    "dex_number": 894,
+    "types": [
+      "Electric"
+    ],
+    "tier": "A",
+    "rank": 60
+  },
+  {
+    "name": "Conkeldurr",
+    "dex_number": 534,
+    "types": [
+      "Fighting"
+    ],
+    "tier": "A",
+    "rank": 61,
+    "shadow": true
+  },
+  {
+    "name": "Delphox",
+    "dex_number": 655,
+    "types": [
+      "Fire",
+      "Psychic"
+    ],
+    "tier": "A",
     "rank": 62,
+    "shadow": true
+  },
+  {
+    "name": "Reshiram",
+    "dex_number": 643,
+    "types": [
+      "Dragon",
+      "Fire"
+    ],
+    "tier": "A",
+    "rank": 63
+  },
+  {
+    "name": "Standard Mode Darmanitan",
+    "dex_number": 555,
+    "types": [
+      "Fire"
+    ],
+    "tier": "A",
+    "rank": 64,
+    "shadow": true
+  },
+  {
+    "name": "Kyogre",
+    "dex_number": 382,
+    "types": [
+      "Water"
+    ],
+    "tier": "A",
+    "rank": 65,
+    "shadow": true
+  },
+  {
+    "name": "Houndoom",
+    "dex_number": 229,
+    "types": [
+      "Dark",
+      "Fire"
+    ],
+    "tier": "A",
+    "rank": 66,
+    "mega": true
+  },
+  {
+    "name": "Toucannon",
+    "dex_number": 733,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "tier": "A",
+    "rank": 67,
+    "shadow": true
+  },
+  {
+    "name": "Apex Ho-Oh",
+    "dex_number": 250,
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "tier": "A",
+    "rank": 68,
     "shadow": true
   },
   {
@@ -662,7 +725,7 @@
       "Dragon"
     ],
     "tier": "A",
-    "rank": 63,
+    "rank": 69,
     "shadow": true
   },
   {
@@ -672,7 +735,7 @@
       "Psychic"
     ],
     "tier": "A",
-    "rank": 64
+    "rank": 70
   },
   {
     "name": "Zekrom",
@@ -682,7 +745,7 @@
       "Electric"
     ],
     "tier": "A",
-    "rank": 65
+    "rank": 71
   },
   {
     "name": "Electivire",
@@ -691,8 +754,28 @@
       "Electric"
     ],
     "tier": "A",
-    "rank": 66,
+    "rank": 72,
     "shadow": true
+  },
+  {
+    "name": "Gigalith",
+    "dex_number": 526,
+    "types": [
+      "Rock"
+    ],
+    "tier": "A",
+    "rank": 73,
+    "shadow": true
+  },
+  {
+    "name": "Blaziken",
+    "dex_number": 257,
+    "types": [
+      "Fire",
+      "Fighting"
+    ],
+    "tier": "A",
+    "rank": 74
   },
   {
     "name": "Ho-Oh",
@@ -702,37 +785,7 @@
       "Flying"
     ],
     "tier": "A",
-    "rank": 67,
-    "shadow": true
-  },
-  {
-    "name": "Kyogre",
-    "dex_number": 382,
-    "types": [
-      "Water"
-    ],
-    "tier": "A",
-    "rank": 68,
-    "shadow": true
-  },
-  {
-    "name": "Kartana",
-    "dex_number": 798,
-    "types": [
-      "Grass",
-      "Steel"
-    ],
-    "tier": "A",
-    "rank": 69
-  },
-  {
-    "name": "Gigalith",
-    "dex_number": 526,
-    "types": [
-      "Rock"
-    ],
-    "tier": "A",
-    "rank": 70,
+    "rank": 75,
     "shadow": true
   },
   {
@@ -743,18 +796,18 @@
       "Dragon"
     ],
     "tier": "A",
-    "rank": 71,
+    "rank": 76,
     "mega": true
   },
   {
-    "name": "Therian Forme Thundurus",
+    "name": "Thundurus (Therian Forme)",
     "dex_number": 642,
     "types": [
       "Electric",
       "Flying"
     ],
     "tier": "A",
-    "rank": 72
+    "rank": 77
   },
   {
     "name": "Magnezone",
@@ -764,8 +817,29 @@
       "Steel"
     ],
     "tier": "A",
-    "rank": 73,
+    "rank": 78,
     "shadow": true
+  },
+  {
+    "name": "Absol",
+    "dex_number": 359,
+    "types": [
+      "Dark"
+    ],
+    "tier": "A",
+    "rank": 79,
+    "mega": true
+  },
+  {
+    "name": "Aerodactyl",
+    "dex_number": 142,
+    "types": [
+      "Rock",
+      "Flying"
+    ],
+    "tier": "A",
+    "rank": 80,
+    "mega": true
   },
   {
     "name": "Latias",
@@ -775,7 +849,17 @@
       "Psychic"
     ],
     "tier": "A",
-    "rank": 74,
+    "rank": 81,
+    "mega": true
+  },
+  {
+    "name": "Manectric",
+    "dex_number": 310,
+    "types": [
+      "Electric"
+    ],
+    "tier": "A",
+    "rank": 82,
     "mega": true
   },
   {
@@ -786,79 +870,7 @@
       "Flying"
     ],
     "tier": "A",
-    "rank": 75,
-    "shadow": true
-  },
-  {
-    "name": "Aerodactyl",
-    "dex_number": 142,
-    "types": [
-      "Rock",
-      "Flying"
-    ],
-    "tier": "A",
-    "rank": 76,
-    "mega": true
-  },
-  {
-    "name": "Absol",
-    "dex_number": 359,
-    "types": [
-      "Dark"
-    ],
-    "tier": "A",
-    "rank": 77,
-    "mega": true
-  },
-  {
-    "name": "Manectric",
-    "dex_number": 310,
-    "types": [
-      "Electric"
-    ],
-    "tier": "A",
-    "rank": 78,
-    "mega": true
-  },
-  {
-    "name": "Machamp",
-    "dex_number": 68,
-    "types": [
-      "Fighting"
-    ],
-    "tier": "A",
-    "rank": 79,
-    "shadow": true
-  },
-  {
-    "name": "Charizard",
-    "dex_number": 6,
-    "types": [
-      "Fire",
-      "Flying"
-    ],
-    "tier": "A",
-    "rank": 80,
-    "shadow": true
-  },
-  {
-    "name": "Incarnate Forme Enamorus",
-    "dex_number": 905,
-    "types": [
-      "Fairy",
-      "Flying"
-    ],
-    "tier": "A",
-    "rank": 81
-  },
-  {
-    "name": "Entei",
-    "dex_number": 244,
-    "types": [
-      "Fire"
-    ],
-    "tier": "A",
-    "rank": 82,
+    "rank": 83,
     "shadow": true
   },
   {
@@ -868,38 +880,38 @@
       "Ground"
     ],
     "tier": "A",
-    "rank": 83
-  },
-  {
-    "name": "Keldeo (Resolute Forme)",
-    "dex_number": 647,
-    "types": [
-      "Water",
-      "Fighting"
-    ],
-    "tier": "A",
     "rank": 84
   },
   {
-    "name": "Gyarados",
-    "dex_number": 130,
+    "name": "Charizard",
+    "dex_number": 6,
     "types": [
-      "Water",
-      "Dark"
+      "Fire",
+      "Flying"
     ],
     "tier": "A",
     "rank": 85,
-    "mega": true
+    "shadow": true
   },
   {
-    "name": "Keldeo (Ordinary Forme)",
-    "dex_number": 647,
+    "name": "Enamorus (Incarnate Forme)",
+    "dex_number": 905,
     "types": [
-      "Water",
-      "Fighting"
+      "Fairy",
+      "Flying"
     ],
     "tier": "A",
     "rank": 86
+  },
+  {
+    "name": "Machamp",
+    "dex_number": 68,
+    "types": [
+      "Fighting"
+    ],
+    "tier": "A",
+    "rank": 87,
+    "shadow": true
   },
   {
     "name": "Rhyperior",
@@ -909,7 +921,49 @@
       "Rock"
     ],
     "tier": "A",
-    "rank": 87
+    "rank": 88
+  },
+  {
+    "name": "Entei",
+    "dex_number": 244,
+    "types": [
+      "Fire"
+    ],
+    "tier": "A",
+    "rank": 89,
+    "shadow": true
+  },
+  {
+    "name": "Gyarados",
+    "dex_number": 130,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "tier": "A",
+    "rank": 90,
+    "mega": true
+  },
+  {
+    "name": "Chesnaught",
+    "dex_number": 652,
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "tier": "A",
+    "rank": 91,
+    "shadow": true
+  },
+  {
+    "name": "Keldeo (Ordinary Forme)",
+    "dex_number": 647,
+    "types": [
+      "Water",
+      "Fighting"
+    ],
+    "tier": "A",
+    "rank": 92
   },
   {
     "name": "Gardevoir",
@@ -919,38 +973,7 @@
       "Fairy"
     ],
     "tier": "A",
-    "rank": 88,
-    "shadow": true
-  },
-  {
-    "name": "Lunala",
-    "dex_number": 792,
-    "types": [
-      "Psychic",
-      "Ghost"
-    ],
-    "tier": "A",
-    "rank": 89
-  },
-  {
-    "name": "Honchkrow",
-    "dex_number": 430,
-    "types": [
-      "Dark",
-      "Flying"
-    ],
-    "tier": "A",
-    "rank": 90,
-    "shadow": true
-  },
-  {
-    "name": "Hariyama",
-    "dex_number": 297,
-    "types": [
-      "Fighting"
-    ],
-    "tier": "A",
-    "rank": 91,
+    "rank": 93,
     "shadow": true
   },
   {
@@ -960,28 +983,8 @@
       "Ghost"
     ],
     "tier": "A",
-    "rank": 92,
+    "rank": 94,
     "mega": true
-  },
-  {
-    "name": "Salamence",
-    "dex_number": 373,
-    "types": [
-      "Dragon",
-      "Flying"
-    ],
-    "tier": "A",
-    "rank": 93
-  },
-  {
-    "name": "Sky Forme Shaymin",
-    "dex_number": 492,
-    "types": [
-      "Grass",
-      "Flying"
-    ],
-    "tier": "A",
-    "rank": 94
   },
   {
     "name": "Palkia",
@@ -995,47 +998,45 @@
     "shadow": true
   },
   {
-    "name": "Torterra",
-    "dex_number": 389,
+    "name": "Lunala",
+    "dex_number": 792,
+    "types": [
+      "Psychic",
+      "Ghost"
+    ],
+    "tier": "A",
+    "rank": 96
+  },
+  {
+    "name": "Shaymin (Sky Forme)",
+    "dex_number": 492,
     "types": [
       "Grass",
-      "Ground"
+      "Flying"
     ],
     "tier": "A",
-    "rank": 96,
-    "shadow": true
+    "rank": 97
   },
   {
-    "name": "Ampharos",
-    "dex_number": 181,
+    "name": "Honchkrow",
+    "dex_number": 430,
     "types": [
-      "Electric",
-      "Dragon"
-    ],
-    "tier": "A",
-    "rank": 97,
-    "mega": true
-  },
-  {
-    "name": "Gengar",
-    "dex_number": 94,
-    "types": [
-      "Ghost",
-      "Poison"
+      "Dark",
+      "Flying"
     ],
     "tier": "A",
     "rank": 98,
     "shadow": true
   },
   {
-    "name": "Sceptile",
-    "dex_number": 254,
+    "name": "Blastoise",
+    "dex_number": 9,
     "types": [
-      "Grass"
+      "Water"
     ],
     "tier": "A",
     "rank": 99,
-    "shadow": true
+    "mega": true
   },
   {
     "name": "Venusaur",
@@ -1049,25 +1050,25 @@
     "mega": true
   },
   {
-    "name": "Blastoise",
-    "dex_number": 9,
+    "name": "Salamence",
+    "dex_number": 373,
     "types": [
-      "Water"
+      "Dragon",
+      "Flying"
     ],
     "tier": "B+",
-    "rank": 101,
-    "mega": true
+    "rank": 101
   },
   {
-    "name": "Swampert",
-    "dex_number": 260,
+    "name": "Ampharos",
+    "dex_number": 181,
     "types": [
-      "Water",
-      "Ground"
+      "Electric",
+      "Dragon"
     ],
     "tier": "B+",
     "rank": 102,
-    "shadow": true
+    "mega": true
   },
   {
     "name": "Hoopa Unbound",
@@ -1080,14 +1081,46 @@
     "rank": 103
   },
   {
-    "name": "Chandelure",
-    "dex_number": 609,
+    "name": "Gengar",
+    "dex_number": 94,
     "types": [
       "Ghost",
-      "Fire"
+      "Poison"
     ],
     "tier": "B+",
-    "rank": 104
+    "rank": 104,
+    "shadow": true
+  },
+  {
+    "name": "Hariyama",
+    "dex_number": 297,
+    "types": [
+      "Fighting"
+    ],
+    "tier": "B+",
+    "rank": 105,
+    "shadow": true
+  },
+  {
+    "name": "Swampert",
+    "dex_number": 260,
+    "types": [
+      "Water",
+      "Ground"
+    ],
+    "tier": "B+",
+    "rank": 106,
+    "shadow": true
+  },
+  {
+    "name": "Sceptile",
+    "dex_number": 254,
+    "types": [
+      "Grass"
+    ],
+    "tier": "B+",
+    "rank": 107,
+    "shadow": true
   },
   {
     "name": "Garchomp",
@@ -1097,17 +1130,29 @@
       "Ground"
     ],
     "tier": "B+",
-    "rank": 105
+    "rank": 108
   },
   {
-    "name": "Alakazam",
-    "dex_number": 65,
+    "name": "Torterra",
+    "dex_number": 389,
     "types": [
-      "Psychic"
+      "Grass",
+      "Ground"
     ],
     "tier": "B+",
-    "rank": 106,
+    "rank": 109,
     "shadow": true
+  },
+  {
+    "name": "Victreebel",
+    "dex_number": 71,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "tier": "B+",
+    "rank": 110,
+    "mega": true
   },
   {
     "name": "Absol",
@@ -1116,8 +1161,68 @@
       "Dark"
     ],
     "tier": "B+",
-    "rank": 107,
+    "rank": 111,
     "shadow": true
+  },
+  {
+    "name": "Alakazam",
+    "dex_number": 65,
+    "types": [
+      "Psychic"
+    ],
+    "tier": "B+",
+    "rank": 112,
+    "shadow": true
+  },
+  {
+    "name": "Chandelure",
+    "dex_number": 609,
+    "types": [
+      "Ghost",
+      "Fire"
+    ],
+    "tier": "B+",
+    "rank": 113
+  },
+  {
+    "name": "Beedrill",
+    "dex_number": 15,
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "tier": "B+",
+    "rank": 114,
+    "mega": true
+  },
+  {
+    "name": "Rampardos",
+    "dex_number": 409,
+    "types": [
+      "Rock"
+    ],
+    "tier": "B+",
+    "rank": 115
+  },
+  {
+    "name": "Tangrowth",
+    "dex_number": 465,
+    "types": [
+      "Grass"
+    ],
+    "tier": "B+",
+    "rank": 116,
+    "shadow": true
+  },
+  {
+    "name": "Moltres",
+    "dex_number": 146,
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "tier": "B+",
+    "rank": 117
   },
   {
     "name": "Infernape",
@@ -1127,17 +1232,7 @@
       "Fighting"
     ],
     "tier": "B+",
-    "rank": 108,
-    "shadow": true
-  },
-  {
-    "name": "Tangrowth",
-    "dex_number": 465,
-    "types": [
-      "Grass"
-    ],
-    "tier": "B+",
-    "rank": 109,
+    "rank": 118,
     "shadow": true
   },
   {
@@ -1148,38 +1243,19 @@
       "Poison"
     ],
     "tier": "B+",
-    "rank": 110,
+    "rank": 119,
     "shadow": true
   },
   {
-    "name": "Typhlosion",
-    "dex_number": 157,
+    "name": "Greninja",
+    "dex_number": 658,
     "types": [
-      "Fire"
+      "Water",
+      "Dark"
     ],
     "tier": "B+",
-    "rank": 111,
+    "rank": 120,
     "shadow": true
-  },
-  {
-    "name": "Rampardos",
-    "dex_number": 409,
-    "types": [
-      "Rock"
-    ],
-    "tier": "B+",
-    "rank": 112
-  },
-  {
-    "name": "Beedrill",
-    "dex_number": 15,
-    "types": [
-      "Bug",
-      "Poison"
-    ],
-    "tier": "B+",
-    "rank": 113,
-    "mega": true
   },
   {
     "name": "Origin Forme Dialga",
@@ -1189,17 +1265,27 @@
       "Dragon"
     ],
     "tier": "B+",
-    "rank": 114
+    "rank": 121
   },
   {
-    "name": "Yveltal",
-    "dex_number": 717,
+    "name": "Typhlosion",
+    "dex_number": 157,
     "types": [
-      "Dark",
-      "Flying"
+      "Fire"
     ],
     "tier": "B+",
-    "rank": 115
+    "rank": 122,
+    "shadow": true
+  },
+  {
+    "name": "Mamoswine",
+    "dex_number": 473,
+    "types": [
+      "Ice",
+      "Ground"
+    ],
+    "tier": "B+",
+    "rank": 123
   },
   {
     "name": "Golem",
@@ -1209,9 +1295,19 @@
       "Electric"
     ],
     "tier": "B+",
-    "rank": 116,
+    "rank": 124,
     "shadow": true,
     "alolan": true
+  },
+  {
+    "name": "Tyranitar",
+    "dex_number": 248,
+    "types": [
+      "Rock",
+      "Dark"
+    ],
+    "tier": "B+",
+    "rank": 125
   },
   {
     "name": "Kingler",
@@ -1220,7 +1316,48 @@
       "Water"
     ],
     "tier": "B+",
-    "rank": 117,
+    "rank": 126,
+    "shadow": true
+  },
+  {
+    "name": "Yveltal",
+    "dex_number": 717,
+    "types": [
+      "Dark",
+      "Flying"
+    ],
+    "tier": "B+",
+    "rank": 127
+  },
+  {
+    "name": "Zarude",
+    "dex_number": 893,
+    "types": [
+      "Dark",
+      "Grass"
+    ],
+    "tier": "B+",
+    "rank": 128
+  },
+  {
+    "name": "Luxray",
+    "dex_number": 405,
+    "types": [
+      "Electric"
+    ],
+    "tier": "B+",
+    "rank": 129,
+    "shadow": true
+  },
+  {
+    "name": "Golurk",
+    "dex_number": 623,
+    "types": [
+      "Ground",
+      "Ghost"
+    ],
+    "tier": "B+",
+    "rank": 130,
     "shadow": true
   },
   {
@@ -1231,87 +1368,17 @@
       "Fire"
     ],
     "tier": "B+",
-    "rank": 118
+    "rank": 131
   },
   {
-    "name": "Tyranitar",
-    "dex_number": 248,
+    "name": "Aurorus",
+    "dex_number": 699,
     "types": [
       "Rock",
-      "Dark"
+      "Ice"
     ],
     "tier": "B+",
-    "rank": 119
-  },
-  {
-    "name": "Zarude",
-    "dex_number": 893,
-    "types": [
-      "Dark",
-      "Grass"
-    ],
-    "tier": "B+",
-    "rank": 120
-  },
-  {
-    "name": "Mamoswine",
-    "dex_number": 473,
-    "types": [
-      "Ice",
-      "Ground"
-    ],
-    "tier": "B+",
-    "rank": 121
-  },
-  {
-    "name": "Luxray",
-    "dex_number": 405,
-    "types": [
-      "Electric"
-    ],
-    "tier": "B+",
-    "rank": 122,
-    "shadow": true
-  },
-  {
-    "name": "Exeggutor",
-    "dex_number": 103,
-    "types": [
-      "Grass",
-      "Psychic"
-    ],
-    "tier": "B+",
-    "rank": 123,
-    "shadow": true
-  },
-  {
-    "name": "Raikou",
-    "dex_number": 243,
-    "types": [
-      "Electric"
-    ],
-    "tier": "B+",
-    "rank": 124
-  },
-  {
-    "name": "Urshifu (Rapid Strike Style)",
-    "dex_number": 892,
-    "types": [
-      "Fighting",
-      "Water"
-    ],
-    "tier": "B+",
-    "rank": 125
-  },
-  {
-    "name": "Golurk",
-    "dex_number": 623,
-    "types": [
-      "Ground",
-      "Ghost"
-    ],
-    "tier": "B+",
-    "rank": 126,
+    "rank": 132,
     "shadow": true
   },
   {
@@ -1322,8 +1389,29 @@
       "Flying"
     ],
     "tier": "B+",
-    "rank": 127,
+    "rank": 133,
     "mega": true
+  },
+  {
+    "name": "Urshifu (Rapid Strike Style)",
+    "dex_number": 892,
+    "types": [
+      "Fighting",
+      "Water"
+    ],
+    "tier": "B+",
+    "rank": 134
+  },
+  {
+    "name": "Exeggutor",
+    "dex_number": 103,
+    "types": [
+      "Grass",
+      "Psychic"
+    ],
+    "tier": "B+",
+    "rank": 135,
+    "shadow": true
   },
   {
     "name": "Metagross",
@@ -1333,29 +1421,57 @@
       "Psychic"
     ],
     "tier": "B+",
-    "rank": 128
+    "rank": 136
   },
   {
-    "name": "Lopunny",
-    "dex_number": 428,
+    "name": "Raikou",
+    "dex_number": 243,
     "types": [
-      "Normal",
-      "Fighting"
+      "Electric"
     ],
     "tier": "B+",
-    "rank": 129,
-    "mega": true
+    "rank": 137
   },
   {
-    "name": "Aurorus",
-    "dex_number": 699,
+    "name": "Darkrai",
+    "dex_number": 491,
+    "types": [
+      "Dark"
+    ],
+    "tier": "B+",
+    "rank": 138
+  },
+  {
+    "name": "Golem",
+    "dex_number": 76,
     "types": [
       "Rock",
-      "Ice"
+      "Ground"
     ],
     "tier": "B+",
-    "rank": 130,
+    "rank": 139,
     "shadow": true
+  },
+  {
+    "name": "Rhydon",
+    "dex_number": 112,
+    "types": [
+      "Ground",
+      "Rock"
+    ],
+    "tier": "B+",
+    "rank": 140,
+    "shadow": true
+  },
+  {
+    "name": "Excadrill",
+    "dex_number": 530,
+    "types": [
+      "Ground",
+      "Steel"
+    ],
+    "tier": "B+",
+    "rank": 141
   },
   {
     "name": "Pidgeot",
@@ -1365,7 +1481,18 @@
       "Flying"
     ],
     "tier": "B+",
-    "rank": 131,
+    "rank": 142,
+    "mega": true
+  },
+  {
+    "name": "Lopunny",
+    "dex_number": 428,
+    "types": [
+      "Normal",
+      "Fighting"
+    ],
+    "tier": "B+",
+    "rank": 143,
     "mega": true
   },
   {
@@ -1376,89 +1503,7 @@
       "Dark"
     ],
     "tier": "B+",
-    "rank": 132
-  },
-  {
-    "name": "Darkrai",
-    "dex_number": 491,
-    "types": [
-      "Dark"
-    ],
-    "tier": "B+",
-    "rank": 133
-  },
-  {
-    "name": "Excadrill",
-    "dex_number": 530,
-    "types": [
-      "Ground",
-      "Steel"
-    ],
-    "tier": "B+",
-    "rank": 134
-  },
-  {
-    "name": "Rhydon",
-    "dex_number": 112,
-    "types": [
-      "Ground",
-      "Rock"
-    ],
-    "tier": "B+",
-    "rank": 135,
-    "shadow": true
-  },
-  {
-    "name": "Golem",
-    "dex_number": 76,
-    "types": [
-      "Rock",
-      "Ground"
-    ],
-    "tier": "B+",
-    "rank": 136,
-    "shadow": true
-  },
-  {
-    "name": "Latias",
-    "dex_number": 380,
-    "types": [
-      "Dragon",
-      "Psychic"
-    ],
-    "tier": "B+",
-    "rank": 137,
-    "shadow": true
-  },
-  {
-    "name": "Magmortar",
-    "dex_number": 467,
-    "types": [
-      "Fire"
-    ],
-    "tier": "B+",
-    "rank": 138,
-    "shadow": true
-  },
-  {
-    "name": "Pheromosa",
-    "dex_number": 795,
-    "types": [
-      "Bug",
-      "Fighting"
-    ],
-    "tier": "B+",
-    "rank": 139
-  },
-  {
-    "name": "Samurott",
-    "dex_number": 503,
-    "types": [
-      "Water"
-    ],
-    "tier": "B+",
-    "rank": 140,
-    "shadow": true
+    "rank": 144
   },
   {
     "name": "Kyogre",
@@ -1467,48 +1512,7 @@
       "Water"
     ],
     "tier": "B+",
-    "rank": 141
-  },
-  {
-    "name": "Roserade",
-    "dex_number": 407,
-    "types": [
-      "Grass",
-      "Poison"
-    ],
-    "tier": "B+",
-    "rank": 142
-  },
-  {
-    "name": "Incarnate Forme Landorus",
-    "dex_number": 645,
-    "types": [
-      "Ground",
-      "Flying"
-    ],
-    "tier": "B+",
-    "rank": 143
-  },
-  {
-    "name": "Sirfetch'd",
-    "dex_number": 865,
-    "types": [
-      "Fighting"
-    ],
-    "tier": "B+",
-    "rank": 144,
-    "shadow": true
-  },
-  {
-    "name": "Empoleon",
-    "dex_number": 395,
-    "types": [
-      "Water",
-      "Steel"
-    ],
-    "tier": "B+",
-    "rank": 145,
-    "shadow": true
+    "rank": 145
   },
   {
     "name": "Baxcalibur",
@@ -1521,14 +1525,54 @@
     "rank": 146
   },
   {
-    "name": "Houndoom",
-    "dex_number": 229,
+    "name": "Samurott",
+    "dex_number": 503,
     "types": [
-      "Dark",
-      "Fire"
+      "Water"
     ],
     "tier": "B+",
     "rank": 147,
+    "shadow": true
+  },
+  {
+    "name": "Pheromosa",
+    "dex_number": 795,
+    "types": [
+      "Bug",
+      "Fighting"
+    ],
+    "tier": "B+",
+    "rank": 148
+  },
+  {
+    "name": "Landorus (Incarnate Forme)",
+    "dex_number": 645,
+    "types": [
+      "Ground",
+      "Flying"
+    ],
+    "tier": "B+",
+    "rank": 149
+  },
+  {
+    "name": "Latias",
+    "dex_number": 380,
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "tier": "B+",
+    "rank": 150,
+    "shadow": true
+  },
+  {
+    "name": "Magmortar",
+    "dex_number": 467,
+    "types": [
+      "Fire"
+    ],
+    "tier": "B",
+    "rank": 151,
     "shadow": true
   },
   {
@@ -1538,18 +1582,18 @@
       "Dragon",
       "Ghost"
     ],
-    "tier": "B+",
-    "rank": 148
+    "tier": "B",
+    "rank": 152
   },
   {
-    "name": "Gallade",
-    "dex_number": 475,
+    "name": "Houndoom",
+    "dex_number": 229,
     "types": [
-      "Psychic",
-      "Fighting"
+      "Dark",
+      "Fire"
     ],
-    "tier": "B+",
-    "rank": 149,
+    "tier": "B",
+    "rank": 153,
     "shadow": true
   },
   {
@@ -1559,8 +1603,28 @@
       "Water",
       "Dragon"
     ],
-    "tier": "B+",
-    "rank": 150
+    "tier": "B",
+    "rank": 154
+  },
+  {
+    "name": "Empoleon",
+    "dex_number": 395,
+    "types": [
+      "Water",
+      "Steel"
+    ],
+    "tier": "B",
+    "rank": 155,
+    "shadow": true
+  },
+  {
+    "name": "Rillaboom",
+    "dex_number": 812,
+    "types": [
+      "Grass"
+    ],
+    "tier": "B",
+    "rank": 156
   },
   {
     "name": "Hydreigon",
@@ -1570,7 +1634,38 @@
       "Dragon"
     ],
     "tier": "B",
-    "rank": 151
+    "rank": 157
+  },
+  {
+    "name": "Roserade",
+    "dex_number": 407,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "tier": "B",
+    "rank": 158
+  },
+  {
+    "name": "Sirfetch'd",
+    "dex_number": 865,
+    "types": [
+      "Fighting"
+    ],
+    "tier": "B",
+    "rank": 159,
+    "shadow": true
+  },
+  {
+    "name": "Gallade",
+    "dex_number": 475,
+    "types": [
+      "Psychic",
+      "Fighting"
+    ],
+    "tier": "B",
+    "rank": 160,
+    "shadow": true
   },
   {
     "name": "Dragonite",
@@ -1580,18 +1675,39 @@
       "Flying"
     ],
     "tier": "B",
-    "rank": 152,
+    "rank": 161,
     "shadow": true
   },
   {
-    "name": "Toxicroak",
-    "dex_number": 454,
+    "name": "Dragonite",
+    "dex_number": 149,
     "types": [
-      "Poison",
-      "Fighting"
+      "Dragon",
+      "Flying"
     ],
     "tier": "B",
-    "rank": 153,
+    "rank": 162,
+    "mega": true
+  },
+  {
+    "name": "Donphan",
+    "dex_number": 232,
+    "types": [
+      "Ground"
+    ],
+    "tier": "B",
+    "rank": 163,
+    "shadow": true
+  },
+  {
+    "name": "Aggron",
+    "dex_number": 306,
+    "types": [
+      "Steel",
+      "Rock"
+    ],
+    "tier": "B",
+    "rank": 164,
     "shadow": true
   },
   {
@@ -1602,122 +1718,8 @@
       "Flying"
     ],
     "tier": "B",
-    "rank": 154,
-    "shadow": true
-  },
-  {
-    "name": "Aggron",
-    "dex_number": 306,
-    "types": [
-      "Steel",
-      "Rock"
-    ],
-    "tier": "B",
-    "rank": 155,
-    "shadow": true
-  },
-  {
-    "name": "Porygon-Z",
-    "dex_number": 474,
-    "types": [
-      "Normal"
-    ],
-    "tier": "B",
-    "rank": 156,
-    "shadow": true
-  },
-  {
-    "name": "Exeggutor",
-    "dex_number": 103,
-    "types": [
-      "Grass",
-      "Dragon"
-    ],
-    "tier": "B",
-    "rank": 157,
-    "shadow": true,
-    "alolan": true
-  },
-  {
-    "name": "Donphan",
-    "dex_number": 232,
-    "types": [
-      "Ground"
-    ],
-    "tier": "B",
-    "rank": 158,
-    "shadow": true
-  },
-  {
-    "name": "Scizor",
-    "dex_number": 212,
-    "types": [
-      "Bug",
-      "Steel"
-    ],
-    "tier": "B",
-    "rank": 159,
-    "mega": true
-  },
-  {
-    "name": "Dialga",
-    "dex_number": 483,
-    "types": [
-      "Steel",
-      "Dragon"
-    ],
-    "tier": "B",
-    "rank": 160
-  },
-  {
-    "name": "Electivire",
-    "dex_number": 466,
-    "types": [
-      "Electric"
-    ],
-    "tier": "B",
-    "rank": 161
-  },
-  {
-    "name": "Feraligatr",
-    "dex_number": 160,
-    "types": [
-      "Water"
-    ],
-    "tier": "B",
-    "rank": 162,
-    "shadow": true
-  },
-  {
-    "name": "Breloom",
-    "dex_number": 286,
-    "types": [
-      "Grass",
-      "Fighting"
-    ],
-    "tier": "B",
-    "rank": 163
-  },
-  {
-    "name": "Tyrantrum",
-    "dex_number": 697,
-    "types": [
-      "Rock",
-      "Dragon"
-    ],
-    "tier": "B",
-    "rank": 164
-  },
-  {
-    "name": "Articuno",
-    "dex_number": 144,
-    "types": [
-      "Psychic",
-      "Flying"
-    ],
-    "tier": "B",
     "rank": 165,
-    "galarian": true
+    "shadow": true
   },
   {
     "name": "Scizor",
@@ -1728,6 +1730,68 @@
     ],
     "tier": "B",
     "rank": 166,
+    "mega": true
+  },
+  {
+    "name": "Dialga",
+    "dex_number": 483,
+    "types": [
+      "Steel",
+      "Dragon"
+    ],
+    "tier": "B",
+    "rank": 167
+  },
+  {
+    "name": "Toxicroak",
+    "dex_number": 454,
+    "types": [
+      "Poison",
+      "Fighting"
+    ],
+    "tier": "B",
+    "rank": 168,
+    "shadow": true
+  },
+  {
+    "name": "Tyrantrum",
+    "dex_number": 697,
+    "types": [
+      "Rock",
+      "Dragon"
+    ],
+    "tier": "B",
+    "rank": 169
+  },
+  {
+    "name": "Ursaluna",
+    "dex_number": 901,
+    "types": [
+      "Ground",
+      "Normal"
+    ],
+    "tier": "B",
+    "rank": 170,
+    "shadow": true
+  },
+  {
+    "name": "Porygon-Z",
+    "dex_number": 474,
+    "types": [
+      "Normal"
+    ],
+    "tier": "B",
+    "rank": 171,
+    "shadow": true
+  },
+  {
+    "name": "Feraligatr",
+    "dex_number": 160,
+    "types": [
+      "Water"
+    ],
+    "tier": "B",
+    "rank": 172,
     "shadow": true
   },
   {
@@ -1737,29 +1801,50 @@
       "Ground"
     ],
     "tier": "B",
-    "rank": 167,
+    "rank": 173,
     "shadow": true
   },
   {
-    "name": "Gyarados",
-    "dex_number": 130,
+    "name": "Scizor",
+    "dex_number": 212,
     "types": [
-      "Water",
-      "Flying"
+      "Bug",
+      "Steel"
     ],
     "tier": "B",
-    "rank": 168,
+    "rank": 174,
     "shadow": true
   },
   {
-    "name": "Tapu Bulu",
-    "dex_number": 787,
+    "name": "Standard Mode Darmanitan",
+    "dex_number": 555,
+    "types": [
+      "Ice"
+    ],
+    "tier": "B",
+    "rank": 175,
+    "galarian": true
+  },
+  {
+    "name": "Electivire",
+    "dex_number": 466,
+    "types": [
+      "Electric"
+    ],
+    "tier": "B",
+    "rank": 176
+  },
+  {
+    "name": "Exeggutor",
+    "dex_number": 103,
     "types": [
       "Grass",
-      "Fairy"
+      "Dragon"
     ],
     "tier": "B",
-    "rank": 169
+    "rank": 177,
+    "shadow": true,
+    "alolan": true
   },
   {
     "name": "Tapu Lele",
@@ -1769,68 +1854,17 @@
       "Fairy"
     ],
     "tier": "B",
-    "rank": 170
+    "rank": 178
   },
   {
-    "name": "Standard Mode Darmanitan",
-    "dex_number": 555,
+    "name": "Gyarados",
+    "dex_number": 130,
     "types": [
-      "Ice"
-    ],
-    "tier": "B",
-    "rank": 171,
-    "galarian": true
-  },
-  {
-    "name": "Overqwil",
-    "dex_number": 904,
-    "types": [
-      "Dark",
-      "Poison"
-    ],
-    "tier": "B",
-    "rank": 172,
-    "shadow": true
-  },
-  {
-    "name": "Moltres",
-    "dex_number": 146,
-    "types": [
-      "Fire",
+      "Water",
       "Flying"
     ],
     "tier": "B",
-    "rank": 173
-  },
-  {
-    "name": "Conkeldurr",
-    "dex_number": 534,
-    "types": [
-      "Fighting"
-    ],
-    "tier": "B",
-    "rank": 174
-  },
-  {
-    "name": "Apex Lugia",
-    "dex_number": 249,
-    "types": [
-      "Psychic",
-      "Flying"
-    ],
-    "tier": "B",
-    "rank": 175,
-    "shadow": true
-  },
-  {
-    "name": "Aerodactyl",
-    "dex_number": 142,
-    "types": [
-      "Rock",
-      "Flying"
-    ],
-    "tier": "B",
-    "rank": 176,
+    "rank": 179,
     "shadow": true
   },
   {
@@ -1841,18 +1875,62 @@
       "Ice"
     ],
     "tier": "B",
-    "rank": 177,
+    "rank": 180,
     "mega": true
   },
   {
-    "name": "Manectric",
-    "dex_number": 310,
+    "name": "Articuno",
+    "dex_number": 144,
     "types": [
-      "Electric"
+      "Psychic",
+      "Flying"
     ],
     "tier": "B",
-    "rank": 178,
+    "rank": 181,
+    "galarian": true
+  },
+  {
+    "name": "Apex Lugia",
+    "dex_number": 249,
+    "types": [
+      "Psychic",
+      "Flying"
+    ],
+    "tier": "B",
+    "rank": 182,
     "shadow": true
+  },
+  {
+    "name": "Overqwil",
+    "dex_number": 904,
+    "types": [
+      "Dark",
+      "Poison"
+    ],
+    "tier": "B",
+    "rank": 183,
+    "shadow": true
+  },
+  {
+    "name": "Aerodactyl",
+    "dex_number": 142,
+    "types": [
+      "Rock",
+      "Flying"
+    ],
+    "tier": "B",
+    "rank": 184,
+    "shadow": true
+  },
+  {
+    "name": "Toucannon",
+    "dex_number": 733,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "tier": "B",
+    "rank": 185
   },
   {
     "name": "Mr. Rime",
@@ -1862,19 +1940,47 @@
       "Psychic"
     ],
     "tier": "B",
-    "rank": 179,
+    "rank": 186,
     "shadow": true
   },
   {
-    "name": "Annihilape",
-    "dex_number": 979,
+    "name": "Breloom",
+    "dex_number": 286,
     "types": [
-      "Fighting",
-      "Ghost"
+      "Grass",
+      "Fighting"
     ],
     "tier": "B",
-    "rank": 180,
+    "rank": 187
+  },
+  {
+    "name": "Tapu Bulu",
+    "dex_number": 787,
+    "types": [
+      "Grass",
+      "Fairy"
+    ],
+    "tier": "B",
+    "rank": 188
+  },
+  {
+    "name": "Manectric",
+    "dex_number": 310,
+    "types": [
+      "Electric"
+    ],
+    "tier": "B",
+    "rank": 189,
     "shadow": true
+  },
+  {
+    "name": "Conkeldurr",
+    "dex_number": 534,
+    "types": [
+      "Fighting"
+    ],
+    "tier": "B",
+    "rank": 190
   },
   {
     "name": "Gholdengo",
@@ -1884,27 +1990,68 @@
       "Ghost"
     ],
     "tier": "B",
-    "rank": 181
+    "rank": 191
   },
   {
-    "name": "Meowscarada",
-    "dex_number": 908,
+    "name": "Annihilape",
+    "dex_number": 979,
     "types": [
-      "Grass",
-      "Dark"
+      "Fighting",
+      "Ghost"
     ],
     "tier": "B",
-    "rank": 182
+    "rank": 192,
+    "shadow": true
   },
   {
-    "name": "Blaziken",
-    "dex_number": 257,
+    "name": "Nihilego",
+    "dex_number": 793,
+    "types": [
+      "Rock",
+      "Poison"
+    ],
+    "tier": "B",
+    "rank": 193
+  },
+  {
+    "name": "Weavile",
+    "dex_number": 461,
+    "types": [
+      "Dark",
+      "Ice"
+    ],
+    "tier": "B",
+    "rank": 194
+  },
+  {
+    "name": "Heatran",
+    "dex_number": 485,
     "types": [
       "Fire",
-      "Fighting"
+      "Steel"
     ],
     "tier": "B",
-    "rank": 183
+    "rank": 195
+  },
+  {
+    "name": "Glalie",
+    "dex_number": 362,
+    "types": [
+      "Ice"
+    ],
+    "tier": "B",
+    "rank": 196,
+    "mega": true
+  },
+  {
+    "name": "Marshadow",
+    "dex_number": 802,
+    "types": [
+      "Fighting",
+      "Ghost"
+    ],
+    "tier": "B",
+    "rank": 197
   },
   {
     "name": "Victreebel",
@@ -1914,7 +2061,18 @@
       "Poison"
     ],
     "tier": "B",
-    "rank": 184,
+    "rank": 198,
+    "shadow": true
+  },
+  {
+    "name": "Crawdaunt",
+    "dex_number": 342,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "tier": "B",
+    "rank": 199,
     "shadow": true
   },
   {
@@ -1925,57 +2083,18 @@
       "Poison"
     ],
     "tier": "B",
-    "rank": 185,
+    "rank": 200,
     "shadow": true
   },
   {
-    "name": "Heatran",
-    "dex_number": 485,
+    "name": "Meowscarada",
+    "dex_number": 908,
     "types": [
-      "Fire",
-      "Steel"
+      "Grass",
+      "Dark"
     ],
-    "tier": "B",
-    "rank": 186
-  },
-  {
-    "name": "Marshadow",
-    "dex_number": 802,
-    "types": [
-      "Fighting",
-      "Ghost"
-    ],
-    "tier": "B",
-    "rank": 187
-  },
-  {
-    "name": "Rillaboom",
-    "dex_number": 812,
-    "types": [
-      "Grass"
-    ],
-    "tier": "B",
-    "rank": 188
-  },
-  {
-    "name": "Weavile",
-    "dex_number": 461,
-    "types": [
-      "Dark",
-      "Ice"
-    ],
-    "tier": "B",
-    "rank": 189
-  },
-  {
-    "name": "Nihilego",
-    "dex_number": 793,
-    "types": [
-      "Rock",
-      "Poison"
-    ],
-    "tier": "B",
-    "rank": 190
+    "tier": "C",
+    "rank": 201
   },
   {
     "name": "Hoopa Confined",
@@ -1984,19 +2103,8 @@
       "Psychic",
       "Ghost"
     ],
-    "tier": "B",
-    "rank": 191
-  },
-  {
-    "name": "Crawdaunt",
-    "dex_number": 342,
-    "types": [
-      "Water",
-      "Dark"
-    ],
-    "tier": "B",
-    "rank": 192,
-    "shadow": true
+    "tier": "C",
+    "rank": 202
   },
   {
     "name": "Tapu Koko",
@@ -2005,86 +2113,8 @@
       "Electric",
       "Fairy"
     ],
-    "tier": "B",
-    "rank": 193
-  },
-  {
-    "name": "Glalie",
-    "dex_number": 362,
-    "types": [
-      "Ice"
-    ],
-    "tier": "B",
-    "rank": 194,
-    "mega": true
-  },
-  {
-    "name": "Standard Mode Darmanitan",
-    "dex_number": 555,
-    "types": [
-      "Fire"
-    ],
-    "tier": "B",
-    "rank": 195
-  },
-  {
-    "name": "Naganadel",
-    "dex_number": 804,
-    "types": [
-      "Poison",
-      "Dragon"
-    ],
-    "tier": "B",
-    "rank": 196
-  },
-  {
-    "name": "Arcanine",
-    "dex_number": 59,
-    "types": [
-      "Fire"
-    ],
-    "tier": "B",
-    "rank": 197,
-    "shadow": true
-  },
-  {
-    "name": "Flygon",
-    "dex_number": 330,
-    "types": [
-      "Ground",
-      "Dragon"
-    ],
-    "tier": "B",
-    "rank": 198,
-    "shadow": true
-  },
-  {
-    "name": "Magnezone",
-    "dex_number": 462,
-    "types": [
-      "Electric",
-      "Steel"
-    ],
-    "tier": "B",
-    "rank": 199
-  },
-  {
-    "name": "Regidrago",
-    "dex_number": 895,
-    "types": [
-      "Dragon"
-    ],
-    "tier": "B",
-    "rank": 200
-  },
-  {
-    "name": "Darmanitan",
-    "dex_number": 555,
-    "types": [
-      "Fire"
-    ],
     "tier": "C",
-    "rank": 201
+    "rank": 203
   },
   {
     "name": "Articuno",
@@ -2094,28 +2124,38 @@
       "Flying"
     ],
     "tier": "C",
-    "rank": 202,
+    "rank": 204,
     "shadow": true
   },
   {
-    "name": "Aggron",
-    "dex_number": 306,
+    "name": "Naganadel",
+    "dex_number": 804,
     "types": [
-      "Steel"
+      "Poison",
+      "Dragon"
     ],
     "tier": "C",
-    "rank": 203,
-    "mega": true
+    "rank": 205
   },
   {
-    "name": "Zapdos",
-    "dex_number": 145,
+    "name": "Regidrago",
+    "dex_number": 895,
     "types": [
-      "Electric",
-      "Flying"
+      "Dragon"
     ],
     "tier": "C",
-    "rank": 204
+    "rank": 206
+  },
+  {
+    "name": "Flygon",
+    "dex_number": 330,
+    "types": [
+      "Ground",
+      "Dragon"
+    ],
+    "tier": "C",
+    "rank": 207,
+    "shadow": true
   },
   {
     "name": "Gigalith",
@@ -2124,27 +2164,27 @@
       "Rock"
     ],
     "tier": "C",
-    "rank": 205
+    "rank": 208
   },
   {
-    "name": "Genesect (Chill Drive)",
-    "dex_number": 649,
+    "name": "Enamorus (Therian Forme)",
+    "dex_number": 905,
     "types": [
-      "Bug",
+      "Fairy",
+      "Flying"
+    ],
+    "tier": "C",
+    "rank": 209
+  },
+  {
+    "name": "Aggron",
+    "dex_number": 306,
+    "types": [
       "Steel"
     ],
     "tier": "C",
-    "rank": 206
-  },
-  {
-    "name": "Primarina",
-    "dex_number": 730,
-    "types": [
-      "Water",
-      "Fairy"
-    ],
-    "tier": "C",
-    "rank": 207
+    "rank": 210,
+    "mega": true
   },
   {
     "name": "Kyurem",
@@ -2154,7 +2194,16 @@
       "Ice"
     ],
     "tier": "C",
-    "rank": 208
+    "rank": 211
+  },
+  {
+    "name": "Standard Mode Darmanitan",
+    "dex_number": 555,
+    "types": [
+      "Fire"
+    ],
+    "tier": "C",
+    "rank": 212
   },
   {
     "name": "Glaceon",
@@ -2163,7 +2212,45 @@
       "Ice"
     ],
     "tier": "C",
-    "rank": 209
+    "rank": 213
+  },
+  {
+    "name": "Genesect (Chill Drive)",
+    "dex_number": 649,
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "tier": "C",
+    "rank": 214
+  },
+  {
+    "name": "Magnezone",
+    "dex_number": 462,
+    "types": [
+      "Electric",
+      "Steel"
+    ],
+    "tier": "C",
+    "rank": 215
+  },
+  {
+    "name": "Darmanitan",
+    "dex_number": 555,
+    "types": [
+      "Fire"
+    ],
+    "tier": "C",
+    "rank": 216
+  },
+  {
+    "name": "Cetitan",
+    "dex_number": 975,
+    "types": [
+      "Ice"
+    ],
+    "tier": "C",
+    "rank": 217
   },
   {
     "name": "Genesect (Shock Drive)",
@@ -2173,17 +2260,7 @@
       "Steel"
     ],
     "tier": "C",
-    "rank": 210
-  },
-  {
-    "name": "Decidueye",
-    "dex_number": 724,
-    "types": [
-      "Grass",
-      "Ghost"
-    ],
-    "tier": "C",
-    "rank": 211
+    "rank": 218
   },
   {
     "name": "Giratina (Altered Forme)",
@@ -2193,50 +2270,28 @@
       "Dragon"
     ],
     "tier": "C",
-    "rank": 212,
+    "rank": 219,
     "shadow": true
   },
   {
-    "name": "Latios",
-    "dex_number": 381,
+    "name": "Primarina",
+    "dex_number": 730,
     "types": [
-      "Dragon",
-      "Psychic"
+      "Water",
+      "Fairy"
     ],
     "tier": "C",
-    "rank": 213
+    "rank": 220
   },
   {
-    "name": "Unfezant",
-    "dex_number": 521,
+    "name": "Zapdos",
+    "dex_number": 145,
     "types": [
-      "Normal",
+      "Electric",
       "Flying"
     ],
     "tier": "C",
-    "rank": 214,
-    "shadow": true
-  },
-  {
-    "name": "Sharpedo",
-    "dex_number": 319,
-    "types": [
-      "Water",
-      "Dark"
-    ],
-    "tier": "C",
-    "rank": 215,
-    "mega": true
-  },
-  {
-    "name": "Quaquaval",
-    "dex_number": 914,
-    "types": [
-      "Water",
-      "Fighting"
-    ],
-    "tier": "C",
-    "rank": 216
+    "rank": 221
   },
   {
     "name": "Haxorus",
@@ -2245,27 +2300,16 @@
       "Dragon"
     ],
     "tier": "C",
-    "rank": 217
+    "rank": 222
   },
   {
-    "name": "Staraptor",
-    "dex_number": 398,
+    "name": "Arcanine",
+    "dex_number": 59,
     "types": [
-      "Normal",
-      "Flying"
+      "Fire"
     ],
     "tier": "C",
-    "rank": 218
-  },
-  {
-    "name": "Ursaluna",
-    "dex_number": 901,
-    "types": [
-      "Ground",
-      "Normal"
-    ],
-    "tier": "C",
-    "rank": 219,
+    "rank": 223,
     "shadow": true
   },
   {
@@ -2276,7 +2320,27 @@
       "Steel"
     ],
     "tier": "C",
-    "rank": 220
+    "rank": 224
+  },
+  {
+    "name": "Sharpedo",
+    "dex_number": 319,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "tier": "C",
+    "rank": 225,
+    "mega": true
+  },
+  {
+    "name": "Absol",
+    "dex_number": 359,
+    "types": [
+      "Dark"
+    ],
+    "tier": "C",
+    "rank": 226
   },
   {
     "name": "Omastar",
@@ -2286,65 +2350,8 @@
       "Water"
     ],
     "tier": "C",
-    "rank": 221,
+    "rank": 227,
     "shadow": true
-  },
-  {
-    "name": "Cetitan",
-    "dex_number": 975,
-    "types": [
-      "Ice"
-    ],
-    "tier": "C",
-    "rank": 222
-  },
-  {
-    "name": "Absol",
-    "dex_number": 359,
-    "types": [
-      "Dark"
-    ],
-    "tier": "C",
-    "rank": 223
-  },
-  {
-    "name": "Hisuian Decidueye",
-    "dex_number": 724,
-    "types": [
-      "Grass",
-      "Fighting"
-    ],
-    "tier": "C",
-    "rank": 224
-  },
-  {
-    "name": "Genesect (Douse Drive)",
-    "dex_number": 649,
-    "types": [
-      "Bug",
-      "Steel"
-    ],
-    "tier": "C",
-    "rank": 225
-  },
-  {
-    "name": "Giratina (Origin Forme)",
-    "dex_number": 487,
-    "types": [
-      "Ghost",
-      "Dragon"
-    ],
-    "tier": "C",
-    "rank": 226
-  },
-  {
-    "name": "Machamp",
-    "dex_number": 68,
-    "types": [
-      "Fighting"
-    ],
-    "tier": "C",
-    "rank": 227
   },
   {
     "name": "Pinsir",
@@ -2357,15 +2364,34 @@
     "shadow": true
   },
   {
-    "name": "Zapdos",
-    "dex_number": 145,
+    "name": "Quaquaval",
+    "dex_number": 914,
     "types": [
-      "Fighting",
-      "Flying"
+      "Water",
+      "Fighting"
     ],
     "tier": "C",
-    "rank": 229,
-    "galarian": true
+    "rank": 229
+  },
+  {
+    "name": "Genesect (Douse Drive)",
+    "dex_number": 649,
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "tier": "C",
+    "rank": 230
+  },
+  {
+    "name": "Giratina (Origin Forme)",
+    "dex_number": 487,
+    "types": [
+      "Ghost",
+      "Dragon"
+    ],
+    "tier": "C",
+    "rank": 231
   },
   {
     "name": "Kingambit",
@@ -2375,18 +2401,27 @@
       "Steel"
     ],
     "tier": "C",
-    "rank": 230
+    "rank": 232
   },
   {
-    "name": "Magneton",
-    "dex_number": 82,
+    "name": "Latios",
+    "dex_number": 381,
     "types": [
-      "Electric",
-      "Steel"
+      "Dragon",
+      "Psychic"
     ],
     "tier": "C",
-    "rank": 231,
-    "shadow": true
+    "rank": 233
+  },
+  {
+    "name": "Decidueye",
+    "dex_number": 724,
+    "types": [
+      "Grass",
+      "Ghost"
+    ],
+    "tier": "C",
+    "rank": 234
   },
   {
     "name": "Lugia",
@@ -2396,27 +2431,8 @@
       "Flying"
     ],
     "tier": "C",
-    "rank": 232,
+    "rank": 235,
     "shadow": true
-  },
-  {
-    "name": "Regigigas",
-    "dex_number": 486,
-    "types": [
-      "Normal"
-    ],
-    "tier": "C",
-    "rank": 233
-  },
-  {
-    "name": "Genesect (Burn Drive)",
-    "dex_number": 649,
-    "types": [
-      "Bug",
-      "Steel"
-    ],
-    "tier": "C",
-    "rank": 234
   },
   {
     "name": "Palkia",
@@ -2426,7 +2442,57 @@
       "Dragon"
     ],
     "tier": "C",
-    "rank": 235
+    "rank": 236
+  },
+  {
+    "name": "Regigigas",
+    "dex_number": 486,
+    "types": [
+      "Normal"
+    ],
+    "tier": "C",
+    "rank": 237
+  },
+  {
+    "name": "Genesect (Burn Drive)",
+    "dex_number": 649,
+    "types": [
+      "Bug",
+      "Steel"
+    ],
+    "tier": "C",
+    "rank": 238
+  },
+  {
+    "name": "Machamp",
+    "dex_number": 68,
+    "types": [
+      "Fighting"
+    ],
+    "tier": "C",
+    "rank": 239
+  },
+  {
+    "name": "Unfezant",
+    "dex_number": 521,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "tier": "C",
+    "rank": 240,
+    "shadow": true
+  },
+  {
+    "name": "Zapdos",
+    "dex_number": 145,
+    "types": [
+      "Fighting",
+      "Flying"
+    ],
+    "tier": "C",
+    "rank": 241,
+    "galarian": true
   },
   {
     "name": "Aurorus",
@@ -2436,17 +2502,7 @@
       "Ice"
     ],
     "tier": "C",
-    "rank": 236
-  },
-  {
-    "name": "Greninja",
-    "dex_number": 658,
-    "types": [
-      "Water",
-      "Dark"
-    ],
-    "tier": "C",
-    "rank": 237
+    "rank": 242
   },
   {
     "name": "Crustle",
@@ -2456,18 +2512,49 @@
       "Rock"
     ],
     "tier": "C",
-    "rank": 238,
+    "rank": 243,
     "shadow": true
   },
   {
-    "name": "Chesnaught",
-    "dex_number": 652,
+    "name": "Staraptor",
+    "dex_number": 398,
+    "types": [
+      "Normal",
+      "Flying"
+    ],
+    "tier": "C",
+    "rank": 244
+  },
+  {
+    "name": "Hisuian Decidueye",
+    "dex_number": 724,
     "types": [
       "Grass",
       "Fighting"
     ],
     "tier": "C",
-    "rank": 239
+    "rank": 245
+  },
+  {
+    "name": "Magneton",
+    "dex_number": 82,
+    "types": [
+      "Electric",
+      "Steel"
+    ],
+    "tier": "C",
+    "rank": 246,
+    "shadow": true
+  },
+  {
+    "name": "Greninja",
+    "dex_number": 658,
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "tier": "C",
+    "rank": 247
   },
   {
     "name": "Gengar",
@@ -2477,18 +2564,7 @@
       "Poison"
     ],
     "tier": "C",
-    "rank": 240
-  },
-  {
-    "name": "Vileplume",
-    "dex_number": 45,
-    "types": [
-      "Grass",
-      "Poison"
-    ],
-    "tier": "C",
-    "rank": 241,
-    "shadow": true
+    "rank": 248
   },
   {
     "name": "Incineroar",
@@ -2498,36 +2574,17 @@
       "Dark"
     ],
     "tier": "C",
-    "rank": 242
+    "rank": 249
   },
   {
-    "name": "Sawk",
-    "dex_number": 539,
+    "name": "Chesnaught",
+    "dex_number": 652,
     "types": [
+      "Grass",
       "Fighting"
     ],
     "tier": "C",
-    "rank": 243,
-    "shadow": true
-  },
-  {
-    "name": "Zebstrika",
-    "dex_number": 523,
-    "types": [
-      "Electric"
-    ],
-    "tier": "C",
-    "rank": 244,
-    "shadow": true
-  },
-  {
-    "name": "Kingler",
-    "dex_number": 99,
-    "types": [
-      "Water"
-    ],
-    "tier": "C",
-    "rank": 245
+    "rank": 250
   },
   {
     "name": "Escavalier",
@@ -2536,8 +2593,8 @@
       "Bug",
       "Steel"
     ],
-    "tier": "C",
-    "rank": 246,
+    "tier": "D",
+    "rank": 251,
     "shadow": true
   },
   {
@@ -2546,29 +2603,8 @@
     "types": [
       "Rock"
     ],
-    "tier": "C",
-    "rank": 247
-  },
-  {
-    "name": "Scolipede",
-    "dex_number": 545,
-    "types": [
-      "Bug",
-      "Poison"
-    ],
-    "tier": "C",
-    "rank": 248,
-    "shadow": true
-  },
-  {
-    "name": "Meganium",
-    "dex_number": 154,
-    "types": [
-      "Grass"
-    ],
-    "tier": "C",
-    "rank": 249,
-    "shadow": true
+    "tier": "D",
+    "rank": 252
   },
   {
     "name": "Nidoking",
@@ -2577,68 +2613,8 @@
       "Poison",
       "Ground"
     ],
-    "tier": "C",
-    "rank": 250,
-    "shadow": true
-  },
-  {
-    "name": "Ninetales",
-    "dex_number": 38,
-    "types": [
-      "Ice",
-      "Fairy"
-    ],
     "tier": "D",
-    "rank": 251,
-    "shadow": true,
-    "alolan": true
-  },
-  {
-    "name": "Delphox",
-    "dex_number": 655,
-    "types": [
-      "Fire",
-      "Psychic"
-    ],
-    "tier": "D",
-    "rank": 252
-  },
-  {
-    "name": "Tsareena",
-    "dex_number": 763,
-    "types": [
-      "Grass"
-    ],
-    "tier": "D",
-    "rank": 253
-  },
-  {
-    "name": "Sceptile",
-    "dex_number": 254,
-    "types": [
-      "Grass"
-    ],
-    "tier": "D",
-    "rank": 254
-  },
-  {
-    "name": "Therian Forme Tornadus",
-    "dex_number": 641,
-    "types": [
-      "Flying"
-    ],
-    "tier": "D",
-    "rank": 255
-  },
-  {
-    "name": "Cacturne",
-    "dex_number": 332,
-    "types": [
-      "Grass",
-      "Dark"
-    ],
-    "tier": "D",
-    "rank": 256,
+    "rank": 253,
     "shadow": true
   },
   {
@@ -2649,7 +2625,39 @@
       "Dark"
     ],
     "tier": "D",
-    "rank": 257
+    "rank": 254
+  },
+  {
+    "name": "Scolipede",
+    "dex_number": 545,
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "tier": "D",
+    "rank": 255,
+    "shadow": true
+  },
+  {
+    "name": "Kingler",
+    "dex_number": 99,
+    "types": [
+      "Water"
+    ],
+    "tier": "D",
+    "rank": 256
+  },
+  {
+    "name": "Ninetales",
+    "dex_number": 38,
+    "types": [
+      "Ice",
+      "Fairy"
+    ],
+    "tier": "D",
+    "rank": 257,
+    "shadow": true,
+    "alolan": true
   },
   {
     "name": "Abomasnow",
@@ -2663,23 +2671,35 @@
     "shadow": true
   },
   {
-    "name": "Regice",
-    "dex_number": 378,
+    "name": "Sawk",
+    "dex_number": 539,
     "types": [
-      "Ice"
+      "Fighting"
     ],
     "tier": "D",
     "rank": 259,
     "shadow": true
   },
   {
-    "name": "Vanilluxe",
-    "dex_number": 584,
+    "name": "Regice",
+    "dex_number": 378,
     "types": [
       "Ice"
     ],
     "tier": "D",
-    "rank": 260
+    "rank": 260,
+    "shadow": true
+  },
+  {
+    "name": "Vileplume",
+    "dex_number": 45,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "tier": "D",
+    "rank": 261,
+    "shadow": true
   },
   {
     "name": "Walrein",
@@ -2689,37 +2709,27 @@
       "Water"
     ],
     "tier": "D",
-    "rank": 261,
+    "rank": 262,
     "shadow": true
   },
   {
-    "name": "Alakazam",
-    "dex_number": 65,
+    "name": "Zebstrika",
+    "dex_number": 523,
     "types": [
-      "Psychic"
+      "Electric"
     ],
     "tier": "D",
-    "rank": 262
-  },
-  {
-    "name": "Xerneas",
-    "dex_number": 716,
-    "types": [
-      "Fairy"
-    ],
-    "tier": "D",
-    "rank": 263
-  },
-  {
-    "name": "Shiftry",
-    "dex_number": 275,
-    "types": [
-      "Grass",
-      "Dark"
-    ],
-    "tier": "D",
-    "rank": 264,
+    "rank": 263,
     "shadow": true
+  },
+  {
+    "name": "Vanilluxe",
+    "dex_number": 584,
+    "types": [
+      "Ice"
+    ],
+    "tier": "D",
+    "rank": 264
   },
   {
     "name": "Golurk",
@@ -2732,13 +2742,42 @@
     "rank": 265
   },
   {
+    "name": "Xerneas",
+    "dex_number": 716,
+    "types": [
+      "Fairy"
+    ],
+    "tier": "D",
+    "rank": 266
+  },
+  {
+    "name": "Delphox",
+    "dex_number": 655,
+    "types": [
+      "Fire",
+      "Psychic"
+    ],
+    "tier": "D",
+    "rank": 267
+  },
+  {
     "name": "Avalugg",
     "dex_number": 713,
     "types": [
       "Ice"
     ],
     "tier": "D",
-    "rank": 266
+    "rank": 268
+  },
+  {
+    "name": "Meganium",
+    "dex_number": 154,
+    "types": [
+      "Grass"
+    ],
+    "tier": "D",
+    "rank": 269,
+    "shadow": true
   },
   {
     "name": "Cloyster",
@@ -2748,7 +2787,7 @@
       "Ice"
     ],
     "tier": "D",
-    "rank": 267,
+    "rank": 270,
     "shadow": true
   },
   {
@@ -2759,17 +2798,56 @@
       "Rock"
     ],
     "tier": "D",
-    "rank": 268
+    "rank": 271
   },
   {
-    "name": "Hisuian Zoroark",
-    "dex_number": 571,
+    "name": "Cacturne",
+    "dex_number": 332,
     "types": [
-      "Normal",
-      "Ghost"
+      "Grass",
+      "Dark"
     ],
     "tier": "D",
-    "rank": 269
+    "rank": 272,
+    "shadow": true
+  },
+  {
+    "name": "Alakazam",
+    "dex_number": 65,
+    "types": [
+      "Psychic"
+    ],
+    "tier": "D",
+    "rank": 273
+  },
+  {
+    "name": "Tsareena",
+    "dex_number": 763,
+    "types": [
+      "Grass"
+    ],
+    "tier": "D",
+    "rank": 274
+  },
+  {
+    "name": "Therian Forme Tornadus",
+    "dex_number": 641,
+    "types": [
+      "Flying"
+    ],
+    "tier": "D",
+    "rank": 275
+  },
+  {
+    "name": "Shiftry",
+    "dex_number": 275,
+    "types": [
+      "Grass",
+      "Dark"
+    ],
+    "tier": "D",
+    "rank": 276,
+    "shadow": true
   },
   {
     "name": "Nidoqueen",
@@ -2779,17 +2857,27 @@
       "Ground"
     ],
     "tier": "D",
-    "rank": 270,
+    "rank": 277,
     "shadow": true
   },
   {
-    "name": "Hariyama",
-    "dex_number": 297,
+    "name": "Hisuian Zoroark",
+    "dex_number": 571,
     "types": [
-      "Fighting"
+      "Normal",
+      "Ghost"
     ],
     "tier": "D",
-    "rank": 271
+    "rank": 278
+  },
+  {
+    "name": "Sceptile",
+    "dex_number": 254,
+    "types": [
+      "Grass"
+    ],
+    "tier": "D",
+    "rank": 279
   },
   {
     "name": "Volcanion",
@@ -2799,16 +2887,7 @@
       "Water"
     ],
     "tier": "D",
-    "rank": 272
-  },
-  {
-    "name": "Tangrowth",
-    "dex_number": 465,
-    "types": [
-      "Grass"
-    ],
-    "tier": "D",
-    "rank": 273
+    "rank": 280
   },
   {
     "name": "Mr. Rime",
@@ -2818,65 +2897,7 @@
       "Psychic"
     ],
     "tier": "D",
-    "rank": 274
-  },
-  {
-    "name": "Buzzwole",
-    "dex_number": 794,
-    "types": [
-      "Bug",
-      "Fighting"
-    ],
-    "tier": "D",
-    "rank": 275
-  },
-  {
-    "name": "Melmetal",
-    "dex_number": 809,
-    "types": [
-      "Steel"
-    ],
-    "tier": "D",
-    "rank": 276
-  },
-  {
-    "name": "Aerodactyl",
-    "dex_number": 142,
-    "types": [
-      "Rock",
-      "Flying"
-    ],
-    "tier": "D",
-    "rank": 277
-  },
-  {
-    "name": "Granbull",
-    "dex_number": 210,
-    "types": [
-      "Fairy"
-    ],
-    "tier": "D",
-    "rank": 278,
-    "shadow": true
-  },
-  {
-    "name": "Espeon",
-    "dex_number": 196,
-    "types": [
-      "Psychic"
-    ],
-    "tier": "D",
-    "rank": 279
-  },
-  {
-    "name": "Venusaur",
-    "dex_number": 3,
-    "types": [
-      "Grass",
-      "Poison"
-    ],
-    "tier": "D",
-    "rank": 280
+    "rank": 281
   },
   {
     "name": "Scyther",
@@ -2886,19 +2907,37 @@
       "Flying"
     ],
     "tier": "D",
-    "rank": 281,
+    "rank": 282,
     "shadow": true
   },
   {
-    "name": "Piloswine",
-    "dex_number": 221,
+    "name": "Granbull",
+    "dex_number": 210,
     "types": [
-      "Ice",
-      "Ground"
+      "Fairy"
     ],
     "tier": "D",
-    "rank": 282,
+    "rank": 283,
     "shadow": true
+  },
+  {
+    "name": "Melmetal",
+    "dex_number": 809,
+    "types": [
+      "Steel"
+    ],
+    "tier": "D",
+    "rank": 284
+  },
+  {
+    "name": "Aerodactyl",
+    "dex_number": 142,
+    "types": [
+      "Rock",
+      "Flying"
+    ],
+    "tier": "D",
+    "rank": 285
   },
   {
     "name": "Dragonite",
@@ -2908,7 +2947,36 @@
       "Flying"
     ],
     "tier": "D",
-    "rank": 283
+    "rank": 286
+  },
+  {
+    "name": "Tangrowth",
+    "dex_number": 465,
+    "types": [
+      "Grass"
+    ],
+    "tier": "D",
+    "rank": 287
+  },
+  {
+    "name": "Hariyama",
+    "dex_number": 297,
+    "types": [
+      "Fighting"
+    ],
+    "tier": "D",
+    "rank": 288
+  },
+  {
+    "name": "Piloswine",
+    "dex_number": 221,
+    "types": [
+      "Ice",
+      "Ground"
+    ],
+    "tier": "D",
+    "rank": 289,
+    "shadow": true
   },
   {
     "name": "Aggron",
@@ -2918,7 +2986,17 @@
       "Rock"
     ],
     "tier": "D",
-    "rank": 284
+    "rank": 290
+  },
+  {
+    "name": "Buzzwole",
+    "dex_number": 794,
+    "types": [
+      "Bug",
+      "Fighting"
+    ],
+    "tier": "D",
+    "rank": 291
   },
   {
     "name": "Regirock",
@@ -2927,7 +3005,7 @@
       "Rock"
     ],
     "tier": "D",
-    "rank": 285,
+    "rank": 292,
     "shadow": true
   },
   {
@@ -2938,17 +3016,26 @@
       "Fighting"
     ],
     "tier": "D",
-    "rank": 286
+    "rank": 293
   },
   {
-    "name": "Frosmoth",
-    "dex_number": 873,
+    "name": "Venusaur",
+    "dex_number": 3,
     "types": [
-      "Ice",
-      "Bug"
+      "Grass",
+      "Poison"
     ],
     "tier": "D",
-    "rank": 287
+    "rank": 294
+  },
+  {
+    "name": "Espeon",
+    "dex_number": 196,
+    "types": [
+      "Psychic"
+    ],
+    "tier": "D",
+    "rank": 295
   },
   {
     "name": "Lapras",
@@ -2958,18 +3045,18 @@
       "Ice"
     ],
     "tier": "D",
-    "rank": 288,
+    "rank": 296,
     "shadow": true
   },
   {
-    "name": "Cobalion",
-    "dex_number": 638,
+    "name": "Frosmoth",
+    "dex_number": 873,
     "types": [
-      "Steel",
-      "Fighting"
+      "Ice",
+      "Bug"
     ],
     "tier": "D",
-    "rank": 289
+    "rank": 297
   },
   {
     "name": "Golem",
@@ -2979,7 +3066,7 @@
       "Ground"
     ],
     "tier": "D",
-    "rank": 290
+    "rank": 298
   },
   {
     "name": "Gardevoir",
@@ -2989,27 +3076,7 @@
       "Fairy"
     ],
     "tier": "D",
-    "rank": 291
-  },
-  {
-    "name": "Swampert",
-    "dex_number": 260,
-    "types": [
-      "Water",
-      "Ground"
-    ],
-    "tier": "D",
-    "rank": 292
-  },
-  {
-    "name": "Articuno",
-    "dex_number": 144,
-    "types": [
-      "Ice",
-      "Flying"
-    ],
-    "tier": "D",
-    "rank": 293
+    "rank": 299
   },
   {
     "name": "Togekiss",
@@ -3017,66 +3084,6 @@
     "types": [
       "Fairy",
       "Flying"
-    ],
-    "tier": "D",
-    "rank": 294
-  },
-  {
-    "name": "Gliscor",
-    "dex_number": 472,
-    "types": [
-      "Ground",
-      "Flying"
-    ],
-    "tier": "D",
-    "rank": 295,
-    "shadow": true
-  },
-  {
-    "name": "Lycanroc (Dusk Form)",
-    "dex_number": 745,
-    "types": [
-      "Rock"
-    ],
-    "tier": "D",
-    "rank": 296
-  },
-  {
-    "name": "Sudowoodo",
-    "dex_number": 185,
-    "types": [
-      "Rock"
-    ],
-    "tier": "D",
-    "rank": 297,
-    "shadow": true
-  },
-  {
-    "name": "Vikavolt",
-    "dex_number": 738,
-    "types": [
-      "Bug",
-      "Electric"
-    ],
-    "tier": "D",
-    "rank": 298
-  },
-  {
-    "name": "Charizard",
-    "dex_number": 6,
-    "types": [
-      "Fire",
-      "Flying"
-    ],
-    "tier": "D",
-    "rank": 299
-  },
-  {
-    "name": "Jynx",
-    "dex_number": 124,
-    "types": [
-      "Ice",
-      "Psychic"
     ],
     "tier": "D",
     "rank": 300

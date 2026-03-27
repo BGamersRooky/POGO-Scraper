@@ -1,16 +1,16 @@
-ALL (689 chars):
-!sp6&pup&+Groudon,+Rayquaz,+Mewtwo,+Eternat,+Kyurem,+Kyogre,+Salamen,+Necrozm,+Blazike,+Zacian,+Lucario,+Rhyperi,+Garchom,+Chandel,+Regigig,+Latios,+Gardevo,+Tyranit,+Raikou,+Gengar,+Zamazen,+Mamoswi,+Heracro,+Gallade,+Chariza,+Moltres,+Excadri,+Diancie,+Metagro,+Terraki,+Alakaza,+Heatran,+Rampard,+Sceptil,+Darkrai,+Swamper,+Zapdos,+Landoru,+Vikavol,+Blaceph,+Weavile,+Emboar,+Tyrantr,+Xurkitr,+Conkeld,+Regiele,+Standar,+Reshira,+Houndoo,+Apex Ho,+Hydreig,+Dialga,+Zekrom,+Electiv,+Ho-Oh,+Kartana,+Gigalit,+Thundur,+Magnezo,+Latias,+Starapt,+Aerodac,+Absol,+Manectr,+Machamp,+Enamoru,+Entei,+Keldeo,+Gyarado,+Lunala,+Honchkr,+Hariyam,+Banette,+Shaymin,+Palkia,+Torterr,+Ampharo,+Venusau
+ALL (666 chars):
+!sp6&pup&+Groudon,+Rayquaz,+Kyogre,+Eternat,+Mewtwo,+Blazike,+Kyurem,+Salamen,+Lucario,+Necrozm,+Zacian,+Rhyperi,+Garchom,+Heracro,+Blaceph,+Gardevo,+Tyranit,+Chandel,+Latios,+Regigig,+Raikou,+Gengar,+Moltres,+Mamoswi,+Zamazen,+Kartana,+(),+Gallade,+Chariza,+Keldeo,+Diancie,+Excadri,+Metagro,+Rampard,+Alakaza,+Terraki,+Heatran,+Sceptil,+Swamper,+Darkrai,+Zapdos,+Tyrantr,+Vikavol,+Weavile,+Xurkitr,+Emboar,+Hydreig,+Regiele,+Conkeld,+Delphox,+Reshira,+Standar,+Houndoo,+Toucann,+Apex Ho,+Dialga,+Zekrom,+Electiv,+Gigalit,+Ho-Oh,+Magnezo,+Absol,+Aerodac,+Latias,+Manectr,+Starapt,+Machamp,+Entei,+Gyarado,+Chesnau,+Banette,+Palkia,+Lunala,+Honchkr,+Blastoi,+Venusau
 
-SHADOW (398 chars):
-!sp6&pup&shadow&+Mewtwo,+Salamen,+Rhyperi,+Chandel,+Regigig,+Raikou,+Garchom,+Mamoswi,+Tyranit,+Groudon,+Blazike,+Moltres,+Excadri,+Metagro,+Heatran,+Rampard,+Darkrai,+Latios,+Zapdos,+Vikavol,+Weavile,+Emboar,+Tyrantr,+Conkeld,+Standar,+Apex Ho,+Hydreig,+Dialga,+Electiv,+Ho-Oh,+Kyogre,+Gigalit,+Magnezo,+Starapt,+Machamp,+Chariza,+Entei,+Gardevo,+Honchkr,+Hariyam,+Palkia,+Torterr,+Gengar,+Sceptil
+SHADOW (394 chars):
+!sp6&pup&shadow&+Mewtwo,+Salamen,+Rhyperi,+Blazike,+Chandel,+Regigig,+Garchom,+Raikou,+Moltres,+Mamoswi,+Tyranit,+Groudon,+(),+Excadri,+Metagro,+Rampard,+Heatran,+Darkrai,+Latios,+Zapdos,+Tyrantr,+Vikavol,+Weavile,+Emboar,+Hydreig,+Conkeld,+Delphox,+Standar,+Kyogre,+Toucann,+Apex Ho,+Dialga,+Electiv,+Gigalit,+Ho-Oh,+Magnezo,+Starapt,+Chariza,+Machamp,+Entei,+Chesnau,+Gardevo,+Palkia,+Honchkr
 
-NON-SHADOW (428 chars):
-!sp6&pup&+Groudon,+Rayquaz,+Eternat,+Kyurem,+Kyogre,+Necrozm,+Blazike,+Zacian,+Lucario,+Garchom,+Salamen,+Latios,+Gardevo,+Tyranit,+Gengar,+Zamazen,+Heracro,+Gallade,+Chariza,+Diancie,+Terraki,+Alakaza,+Sceptil,+Swamper,+Metagro,+Landoru,+Blaceph,+Xurkitr,+Regiele,+Reshira,+Houndoo,+Mewtwo,+Zekrom,+Kartana,+Thundur,+Latias,+Aerodac,+Absol,+Manectr,+Enamoru,+Keldeo,+Gyarado,+Rhyperi,+Lunala,+Banette,+Shaymin,+Ampharo,+Venusau
+NON-SHADOW (396 chars):
+!sp6&pup&+Groudon,+Rayquaz,+Kyogre,+Eternat,+Blazike,+Kyurem,+Lucario,+Necrozm,+Zacian,+Garchom,+Heracro,+Blaceph,+Salamen,+Gardevo,+Tyranit,+Latios,+Gengar,+Zamazen,+Kartana,+Gallade,+Chariza,+Keldeo,+Diancie,+Alakaza,+Terraki,+Sceptil,+Swamper,+Metagro,+(),+Xurkitr,+Regiele,+Reshira,+Houndoo,+Mewtwo,+Zekrom,+Absol,+Aerodac,+Latias,+Manectr,+Rhyperi,+Gyarado,+Banette,+Lunala,+Blastoi,+Venusau
 
 TIERS:
-S (165 chars):
-!sp6&pup&+Groudon,+Rayquaz,+Mewtwo,+Eternat,+Kyurem,+Kyogre,+Salamen,+Necrozm,+Blazike,+Zacian,+Lucario,+Rhyperi,+Garchom,+Chandel,+Regigig,+Latios,+Gardevo,+Tyranit
-A+ (265 chars):
-!sp6&pup&+Raikou,+Necrozm,+Gengar,+Garchom,+Zamazen,+Mamoswi,+Tyranit,+Heracro,+Rayquaz,+Groudon,+Gallade,+Blazike,+Chariza,+Moltres,+Excadri,+Diancie,+Metagro,+Terraki,+Alakaza,+Heatran,+Rampard,+Sceptil,+Darkrai,+Latios,+Swamper,+Zapdos,+Landoru,+Vikavol,+Blaceph
-A (424 chars):
-!sp6&pup&+Weavile,+Emboar,+Tyrantr,+Xurkitr,+Conkeld,+Regiele,+Standar,+Lucario,+Reshira,+Houndoo,+Apex Ho,+Hydreig,+Dialga,+Mewtwo,+Zekrom,+Electiv,+Ho-Oh,+Kyogre,+Kartana,+Gigalit,+Chariza,+Thundur,+Magnezo,+Latias,+Starapt,+Aerodac,+Absol,+Manectr,+Machamp,+Enamoru,+Entei,+Groudon,+Keldeo,+Gyarado,+Rhyperi,+Gardevo,+Lunala,+Honchkr,+Hariyam,+Banette,+Salamen,+Shaymin,+Palkia,+Torterr,+Ampharo,+Gengar,+Sceptil,+Venusau
+S (157 chars):
+!sp6&pup&+Groudon,+Rayquaz,+Kyogre,+Eternat,+Mewtwo,+Blazike,+Kyurem,+Salamen,+Lucario,+Necrozm,+Zacian,+Rhyperi,+Garchom,+Heracro,+Blaceph,+Gardevo,+Tyranit
+A+ (251 chars):
+!sp6&pup&+Chandel,+Latios,+Regigig,+Garchom,+Necrozm,+Raikou,+Gengar,+Moltres,+Mamoswi,+Zamazen,+Tyranit,+Groudon,+Kartana,+Rayquaz,+(),+Gallade,+Chariza,+Keldeo,+Diancie,+Excadri,+Metagro,+Rampard,+Alakaza,+Terraki,+Heatran,+Sceptil,+Swamper,+Darkrai
+A (401 chars):
+!sp6&pup&+(),+Lucario,+Zapdos,+Tyrantr,+Vikavol,+Weavile,+Xurkitr,+Emboar,+Hydreig,+Regiele,+Conkeld,+Delphox,+Reshira,+Standar,+Kyogre,+Houndoo,+Toucann,+Apex Ho,+Dialga,+Mewtwo,+Zekrom,+Electiv,+Gigalit,+Blazike,+Ho-Oh,+Chariza,+Magnezo,+Absol,+Aerodac,+Latias,+Manectr,+Starapt,+Groudon,+Machamp,+Rhyperi,+Entei,+Gyarado,+Chesnau,+Keldeo,+Gardevo,+Banette,+Palkia,+Lunala,+Honchkr,+Blastoi,+Venusau

@@ -151,14 +151,14 @@ func main() {
 						seg = seg[:j]
 					}
 					// seg examples: "464", "383-Primal", "150-Shadow"
-					digits := strings.Map(func(r rune) rune {
+					dexDigits := strings.Map(func(r rune) rune {
 						if r >= '0' && r <= '9' {
 							return r
 						}
 						return -1
 					}, seg)
-					if digits != "" {
-						if v, err := strconv.Atoi(digits); err == nil {
+					if dexDigits != "" {
+						if v, err := strconv.Atoi(dexDigits); err == nil {
 							dexID = v
 						}
 					}
@@ -183,10 +183,6 @@ func main() {
 
 	// print all pokemons after scraping
 	c.OnScraped(func(r *colly.Response) {
-		// for _, p := range pokemons {
-		// 	fmt.Printf("Name: %s, Types: %v, Tier: %s, Rank: %d, Shadow: %v, Mega: %v\n", p.Name, p.Types, p.Tier, p.Rank, p.Shadow, p.Mega)
-		// }
-
 		// write scraped list to JSON file
 		if err := writeToJSON("pokemons.json", pokemons); err != nil {
 			log.Printf("failed to write JSON: %v", err)
